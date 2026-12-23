@@ -1,0 +1,18 @@
+{
+  "opening_principal": "1000.00",
+  "annual_nominal_rate": "0.12",
+  "payments_per_year": 12,
+  "balance_tolerance": "0.01",
+  "payments": [
+    {
+      "period": 1,
+      "amount": "110.00",
+      "reported_closing_balance": "900.00"
+    },
+    {
+      "period": 2,
+      "amount": "109.00",
+      "reported_closing_balance": "801.00"
+    }
+  ]
+}
